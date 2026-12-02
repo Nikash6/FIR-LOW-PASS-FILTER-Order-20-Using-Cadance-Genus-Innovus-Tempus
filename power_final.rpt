@@ -1,0 +1,96 @@
+Using Power View: wc.
+Load RC corner of view wc
+Begin Boundary Leakage Calculation
+Ended Boundary Leakage Calculation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2193.44MB/4021.47MB/2389.39MB)
+Begin Static Power Report Generation
+*----------------------------------------------------------------------------------------
+*	Innovus 21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-02 11:42:04 (2026-Dec-02 06:12:04 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: FIR
+*
+*	Liberty Libraries used:
+*	        wc: ../../../install/FOUNDRY/digital/180nm/dig/lib/slow.lib
+*
+*	Parasitic Files used:
+*
+*       Power View : wc
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs
+*
+*       report_power
+*
+-----------------------------------------------------------------------------------------
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:       36.48635276 	   80.6882%
+Total Switching Power:       8.71511824 	   19.2732%
+Total Leakage Power:         0.01747308 	    0.0386%
+Total Power:                45.21894409
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         15.82        2.24     0.00332       18.06       39.94
+Macro                                  0           0           0           0           0
+IO                                     0           0           0           0           0
+Combinational                      20.67       6.475     0.01415       27.16       60.06
+Clock (Combinational)                  0           0           0           0           0
+Clock (Sequential)                     0           0           0           0           0
+-----------------------------------------------------------------------------------------
+Total                              36.49       8.715     0.01747       45.22         100
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Default                  1.62      36.49       8.715     0.01747       45.22         100
+ 
+ 
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*              Highest Average Power:                     g8514 (CMPR42X2):          0.04146
+*              Highest Leakage Power: const_mul_101_26_cdnca_013_1__2802 (CMPR42X2):        9.437e-06
+*                Total Cap:      2.10742e-10 F
+*                Total instances in design:  9578
+*                Total instances in design with no power:     0
+*                Total instances in design with no activty:     0
+
+*                Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+ 
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2193.44MB/4021.47MB/2389.39MB)
+
